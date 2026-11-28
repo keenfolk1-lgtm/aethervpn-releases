@@ -6,14 +6,14 @@
 
 <p align="center">
   <a href="https://github.com/keenfolk1-lgtm/aethervpn-releases/releases/latest"><img src="https://img.shields.io/github/v/release/keenfolk1-lgtm/aethervpn-releases?label=release&color=2ea44f" alt="Release" /></a>
-  <a href="https://www.virustotal.com/gui/file/3110767b48156595574f535a2869f17b9057f2fce75d78c31e80259252cebed5"><img src="https://img.shields.io/badge/VirusTotal%20Android-check%20report-2ea44f" alt="VirusTotal Android" /></a>
-  <a href="https://www.virustotal.com/gui/file/0410789bd40ec20c5cca9249880a5f517d5487d5234ef28374810b55dc1c3ba2"><img src="https://img.shields.io/badge/VirusTotal%20Windows-check%20report-2ea44f" alt="VirusTotal Windows" /></a>
+  <a href="https://www.virustotal.com/gui/file/dcfd9550b26f84d45621412911fd887c8a8f89986f0f366f03c1e31bd2dcc404"><img src="https://img.shields.io/badge/VirusTotal%20Android-check%20report-2ea44f" alt="VirusTotal Android" /></a>
+  <a href="https://www.virustotal.com/gui/file/08c1967d96288247623890a578f885e265c89977d77e273e55d2b8e71faf3dc5"><img src="https://img.shields.io/badge/VirusTotal%20Windows-check%20report-2ea44f" alt="VirusTotal Windows" /></a>
   <a href="https://t.me/AetherAccessBot"><img src="https://img.shields.io/badge/Telegram-@AetherAccessBot-26A5E4" alt="Telegram Bot" /></a>
 </p>
 
 Клиент AetherVPN для Android и Windows. В этом репозитории публикуются готовые сборки и контрольные суммы SHA-256, исходный код закрыт.
 
-## Скачать (v2.1.3)
+## Скачать (v2.1.4)
 
 Актуальные файлы лежат в разделе [Releases](https://github.com/keenfolk1-lgtm/aethervpn-releases/releases/latest):
 
@@ -54,10 +54,10 @@ AetherVPN работает на собственном закрытом прот
 Get-FileHash .\AetherVPN-Windows.exe -Algorithm SHA256
 ```
 
-Результаты проверки сборки v2.1.3:
+Результаты проверки сборки v2.1.4:
 
-- `AetherVPN-Android.apk`: [отчет VirusTotal](https://www.virustotal.com/gui/file/3110767b48156595574f535a2869f17b9057f2fce75d78c31e80259252cebed5) | SHA-256 `3110767b48156595574f535a2869f17b9057f2fce75d78c31e80259252cebed5`
-- `AetherVPN-Windows.exe`: [отчет VirusTotal](https://www.virustotal.com/gui/file/0410789bd40ec20c5cca9249880a5f517d5487d5234ef28374810b55dc1c3ba2) | SHA-256 `0410789bd40ec20c5cca9249880a5f517d5487d5234ef28374810b55dc1c3ba2`
+- `AetherVPN-Android.apk`: [отчет VirusTotal](https://www.virustotal.com/gui/file/dcfd9550b26f84d45621412911fd887c8a8f89986f0f366f03c1e31bd2dcc404) | SHA-256 `dcfd9550b26f84d45621412911fd887c8a8f89986f0f366f03c1e31bd2dcc404`
+- `AetherVPN-Windows.exe`: [отчет VirusTotal](https://www.virustotal.com/gui/file/08c1967d96288247623890a578f885e265c89977d77e273e55d2b8e71faf3dc5) | SHA-256 `08c1967d96288247623890a578f885e265c89977d77e273e55d2b8e71faf3dc5`
 
 ### Почему на неподписанном Windows-файле возможны эвристические срабатывания на VirusTotal
 
